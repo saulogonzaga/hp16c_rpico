@@ -1,0 +1,252 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="210mm" height="297mm" viewBox="0 0 210 297" font-family="DejaVu Sans">
+<rect x="0" y="0" width="210" height="297" rx="0" fill="white" stroke="none" stroke-width=".25"/>
+<text x="18" y="15" font-size="6.3" font-weight="700" fill="#132b35" text-anchor="start">16C   /   Raspberry Pi Pico</text>
+<text x="192" y="14.6" font-size="3.4" font-weight="700" fill="#006b61" text-anchor="end">NV3007    •    2,79″    /    SPI0</text>
+<text x="18" y="22" font-size="3.05" font-weight="400" fill="#46616b" text-anchor="start">Estudo do painel frontal     /     Dimensões em mm     /     A4 a 100%     /     Escala 1:1</text>
+<path d="M18 30L192 30" stroke="#46616b" stroke-width="0.24"/>
+<path d="M18 28L18 33" stroke="#46616b" stroke-width="0.24"/>
+<path d="M192 28L192 33" stroke="#46616b" stroke-width="0.24"/>
+<rect x="95" y="27.5" width="20" height="5" rx="0" fill="white" stroke="none" stroke-width=".25"/>
+<text x="105" y="31.1" font-size="3.1" font-weight="700" fill="#46616b" text-anchor="middle">174</text>
+<path d="M13 35L13 141" stroke="#46616b" stroke-width="0.24"/>
+<path d="M11 35L16 35" stroke="#46616b" stroke-width="0.24"/>
+<path d="M11 141L16 141" stroke="#46616b" stroke-width="0.24"/>
+<rect x="7" y="85" width="10" height="6" rx="0" fill="white" stroke="none" stroke-width=".25"/>
+<text x="12" y="89" font-size="3.1" font-weight="700" fill="#46616b" text-anchor="middle">106</text>
+<rect x="18" y="35" width="174" height="106" rx="4" fill="#232a30" stroke="none" stroke-width=".25"/>
+<rect x="20.5" y="37.5" width="169" height="31" rx="2" fill="#dce3e0" stroke="none" stroke-width=".25"/>
+<rect x="66" y="40.05" width="78" height="25.9" rx="1.2" fill="#25383f" stroke="none" stroke-width=".25"/>
+<rect x="72" y="41.5" width="66" height="23" rx="1" fill="#050d10" stroke="none" stroke-width=".25"/>
+<image x="72.93" y="42.36" width="64.14" height="21.28" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAawAAACOBAMAAACf9SEWAAAAIGNIUk0AAHomAACAhAAA+gAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAAYUExURRAgKQAQEO7y9pS2vSlIUqT/1WLK/////86jOwUAAAABYktHRAcWYYjrAAAAB3RJTUUH6gwbEBEQa6s/3wAAAfhJREFUeNrtm+ttgzAURlkBRSzABhUrZAF+sEL2H6EhBOMnNiAC1z5Hilr85do+1DWppVYVAECe1CbBNmGgJQm0vrTt/BpZrrU3qEtvu5afq/Xouu7P1Hq8Gx5TY2la5rWdTwL+utO9fApofSffWrk3qH6kpCvYW0aBWvNWoS9DK/crqHa0fqcVX4TLA8DaM9C6WGtlg688Vtdu8PYjuiCtbR+e2mUvue7Dk7Y0y9ASAX9vSQItSaAFALCBZ5bYG2QmoCUJtCSBliQCWsNIP33ffC48bzKCYMX2IDhG0uArWlPNoNUYRbUbBCu2B8Ex0gYvTyu/Rah30fRWMGiBE9a+rrwVSYEzgdpXERjc1mp0af02jYEKx8AOPfczUJEW2BMwGmODo4UWWmihhRZaaKGFFlpooYUWWoVoZXpEo+7IkeOxtK6MqR7r6uipblqQ1JU74d1dHT7Vla2V3yK0f2uNQM2iD1TsC+J7SZ0SrGg5e6weaLctULEviO78xgT2PrfQQgsttNBCCy200EILLbTQQgutDLUyPaJRP44LTsE2VQRntaJ1zZnlporgrMrTynQRigctSaAlCbQkkes/6AIAAACcyus1veTRfVi+onVnZhVHCa0bUqLW20mmVTVvFJ4NI18toUswtgjRuhdoSaJMLQAAAACI8g9tcKI4XX9E1AAAACV0RVh0ZGF0ZTpjcmVhdGUAMjAyNi0xMi0yN1QxNjoxNzoxNCswMDowMGAmt+gAAAAldEVYdGRhdGU6bW9kaWZ5ADIwMjYtMTItMjdUMTY6MTc6MTQrMDA6MDARew9UAAAAKHRFWHRkYXRlOnRpbWVzdGFtcAAyMDI2LTEyLTI3VDE2OjE3OjE2KzAwOjAw0fE/ogAAAABJRU5ErkJggg=="/>
+<text x="43" y="54.1" font-size="9.5" font-weight="700" fill="#132b35" text-anchor="middle">16C</text>
+<text x="43" y="60.4" font-size="3.3" font-weight="700" fill="#006b61" text-anchor="middle">R P N</text>
+<text x="166.5" y="50.1" font-size="4.1" font-weight="700" fill="#132b35" text-anchor="middle">RP2040</text>
+<text x="166.5" y="56.1" font-size="3.25" font-weight="700" fill="#006b61" text-anchor="middle">428 × 142</text>
+<text x="166.5" y="61.1" font-size="2.6" font-weight="400" fill="#46616b" text-anchor="middle">TFT    /    SPI</text>
+<rect x="24.6" y="75.3" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="31.2" y="74.14999999999999" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">SL</text>
+<text x="31.2" y="85.7" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">LJ</text>
+<text x="31.2" y="81.2" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">A</text>
+<rect x="40.99999999999999" y="75.3" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="47.599999999999994" y="74.14999999999999" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">SR</text>
+<text x="47.599999999999994" y="85.7" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">ASR</text>
+<text x="47.599999999999994" y="81.2" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">B</text>
+<rect x="57.4" y="75.3" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="64.0" y="74.14999999999999" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">RL</text>
+<text x="64.0" y="85.7" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">RLC</text>
+<text x="64.0" y="81.2" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">C</text>
+<rect x="73.8" y="75.3" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="80.39999999999999" y="74.14999999999999" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">RR</text>
+<text x="80.39999999999999" y="85.7" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">RRC</text>
+<text x="80.39999999999999" y="81.2" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">D</text>
+<rect x="90.2" y="75.3" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="96.8" y="74.14999999999999" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">RLn</text>
+<text x="96.8" y="85.7" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">RLCn</text>
+<text x="96.8" y="81.2" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">E</text>
+<rect x="106.60000000000001" y="75.3" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="113.2" y="74.14999999999999" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">RRn</text>
+<text x="113.2" y="85.7" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">RRCn</text>
+<text x="113.2" y="81.2" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">F</text>
+<rect x="123.0" y="75.3" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="129.6" y="74.14999999999999" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">MASKL</text>
+<text x="129.6" y="85.7" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">#B</text>
+<text x="129.6" y="81.2" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">7</text>
+<rect x="139.39999999999998" y="75.3" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="145.99999999999997" y="74.14999999999999" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">MASKR</text>
+<text x="145.99999999999997" y="85.7" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">ABS</text>
+<text x="145.99999999999997" y="81.2" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">8</text>
+<rect x="155.79999999999998" y="75.3" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="162.39999999999998" y="74.14999999999999" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">RMD</text>
+<text x="162.39999999999998" y="85.7" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">DBLR</text>
+<text x="162.39999999999998" y="81.2" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">9</text>
+<rect x="172.2" y="75.3" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="178.79999999999998" y="74.14999999999999" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">XOR</text>
+<text x="178.79999999999998" y="85.7" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">DBL÷</text>
+<text x="178.79999999999998" y="81.2" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">÷</text>
+<rect x="24.6" y="91.9" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="31.2" y="90.75" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">x⇄(i)</text>
+<text x="31.2" y="102.30000000000001" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">RTN</text>
+<text x="31.2" y="97.80000000000001" font-size="3" font-weight="700" fill="white" text-anchor="middle">GSB</text>
+<rect x="40.99999999999999" y="91.9" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="47.599999999999994" y="90.75" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">x⇄I</text>
+<text x="47.599999999999994" y="102.30000000000001" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">LBL</text>
+<text x="47.599999999999994" y="97.80000000000001" font-size="3" font-weight="700" fill="white" text-anchor="middle">GTO</text>
+<rect x="57.4" y="91.9" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="64.0" y="90.75" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">SHOW</text>
+<text x="64.0" y="102.30000000000001" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">DSZ</text>
+<text x="64.0" y="97.80000000000001" font-size="3" font-weight="700" fill="white" text-anchor="middle">HEX</text>
+<rect x="73.8" y="91.9" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="80.39999999999999" y="90.75" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">SHOW</text>
+<text x="80.39999999999999" y="102.30000000000001" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">ISZ</text>
+<text x="80.39999999999999" y="97.80000000000001" font-size="3" font-weight="700" fill="white" text-anchor="middle">DEC</text>
+<rect x="90.2" y="91.9" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="96.8" y="90.75" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">SHOW</text>
+<text x="96.8" y="102.30000000000001" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">√x</text>
+<text x="96.8" y="97.80000000000001" font-size="3" font-weight="700" fill="white" text-anchor="middle">OCT</text>
+<rect x="106.60000000000001" y="91.9" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="113.2" y="90.75" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">SHOW</text>
+<text x="113.2" y="102.30000000000001" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">1/x</text>
+<text x="113.2" y="97.80000000000001" font-size="3" font-weight="700" fill="white" text-anchor="middle">BIN</text>
+<rect x="123.0" y="91.9" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="129.6" y="90.75" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">SB</text>
+<text x="129.6" y="102.30000000000001" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">SF</text>
+<text x="129.6" y="97.80000000000001" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">4</text>
+<rect x="139.39999999999998" y="91.9" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="145.99999999999997" y="90.75" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">CB</text>
+<text x="145.99999999999997" y="102.30000000000001" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">CF</text>
+<text x="145.99999999999997" y="97.80000000000001" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">5</text>
+<rect x="155.79999999999998" y="91.9" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="162.39999999999998" y="90.75" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">B?</text>
+<text x="162.39999999999998" y="102.30000000000001" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">F?</text>
+<text x="162.39999999999998" y="97.80000000000001" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">6</text>
+<rect x="172.2" y="91.9" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="178.79999999999998" y="90.75" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">AND</text>
+<text x="178.79999999999998" y="102.30000000000001" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">DBL×</text>
+<text x="178.79999999999998" y="97.80000000000001" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">×</text>
+<rect x="24.6" y="108.5" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="31.2" y="107.35" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">(i)</text>
+<text x="31.2" y="118.9" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">P/R</text>
+<text x="31.2" y="114.4" font-size="3" font-weight="700" fill="white" text-anchor="middle">R/S</text>
+<rect x="40.99999999999999" y="108.5" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="47.599999999999994" y="107.35" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">I</text>
+<text x="47.599999999999994" y="118.9" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">BST</text>
+<text x="47.599999999999994" y="114.4" font-size="3" font-weight="700" fill="white" text-anchor="middle">SST</text>
+<rect x="57.4" y="108.5" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="64.0" y="107.35" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">CLR PRG</text>
+<text x="64.0" y="118.9" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">R↑</text>
+<text x="64.0" y="114.4" font-size="3" font-weight="700" fill="white" text-anchor="middle">R↓</text>
+<rect x="73.8" y="108.5" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="80.39999999999999" y="107.35" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">CLR REG</text>
+<text x="80.39999999999999" y="118.9" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">PSE</text>
+<text x="80.39999999999999" y="114.4" font-size="3" font-weight="700" fill="white" text-anchor="middle">x⇄y</text>
+<rect x="90.2" y="108.5" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="96.8" y="107.35" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">PREFIX</text>
+<text x="96.8" y="118.9" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">CLX</text>
+<text x="96.8" y="114.4" font-size="3" font-weight="700" fill="white" text-anchor="middle">BSP</text>
+<rect x="106.60000000000001" y="108.5" width="13.2" height="28.1" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="113.2" y="107.35" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">WINDOW</text>
+<text x="113.2" y="135.5" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">LST x</text>
+<text x="113.2" y="113.2" font-size="3.3" font-weight="700" fill="white" text-anchor="middle">E</text>
+<text x="113.2" y="117.9" font-size="3.3" font-weight="700" fill="white" text-anchor="middle">N</text>
+<text x="113.2" y="122.60000000000001" font-size="3.3" font-weight="700" fill="white" text-anchor="middle">T</text>
+<text x="113.2" y="127.30000000000001" font-size="3.3" font-weight="700" fill="white" text-anchor="middle">E</text>
+<text x="113.2" y="132.0" font-size="3.3" font-weight="700" fill="white" text-anchor="middle">R</text>
+<rect x="123.0" y="108.5" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="129.6" y="107.35" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">1’S</text>
+<text x="129.6" y="118.9" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">X≤Y</text>
+<text x="129.6" y="114.4" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">1</text>
+<rect x="139.39999999999998" y="108.5" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="145.99999999999997" y="107.35" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">2’S</text>
+<text x="145.99999999999997" y="118.9" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">X&lt;0</text>
+<text x="145.99999999999997" y="114.4" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">2</text>
+<rect x="155.79999999999998" y="108.5" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="162.39999999999998" y="107.35" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">UNSGN</text>
+<text x="162.39999999999998" y="118.9" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">X&gt;Y</text>
+<text x="162.39999999999998" y="114.4" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">3</text>
+<rect x="172.2" y="108.5" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="178.79999999999998" y="107.35" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">NOT</text>
+<text x="178.79999999999998" y="118.9" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">X&gt;0</text>
+<text x="178.79999999999998" y="114.4" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">−</text>
+<rect x="24.6" y="125.1" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="31.2" y="132.4" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">ON</text>
+<rect x="40.99999999999999" y="125.1" width="13.2" height="11.5" rx="1" fill="#ffb651" stroke="#10191f" stroke-width=".25"/>
+<text x="47.599999999999994" y="132.4" font-size="3.9" font-weight="700" fill="#132b35" text-anchor="middle">f</text>
+<rect x="57.4" y="125.1" width="13.2" height="11.5" rx="1" fill="#62bee9" stroke="#10191f" stroke-width=".25"/>
+<text x="64.0" y="132.4" font-size="3.9" font-weight="700" fill="#132b35" text-anchor="middle">g</text>
+<rect x="73.8" y="125.1" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="80.39999999999999" y="123.94999999999999" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">WSIZE</text>
+<text x="80.39999999999999" y="135.5" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">◂</text>
+<text x="80.39999999999999" y="131.0" font-size="3" font-weight="700" fill="white" text-anchor="middle">STO</text>
+<rect x="90.2" y="125.1" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="96.8" y="123.94999999999999" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">FLOAT</text>
+<text x="96.8" y="135.5" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">▸</text>
+<text x="96.8" y="131.0" font-size="3" font-weight="700" fill="white" text-anchor="middle">RCL</text>
+<rect x="123.0" y="125.1" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="129.6" y="123.94999999999999" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">MEM</text>
+<text x="129.6" y="135.5" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">X≠Y</text>
+<text x="129.6" y="131.0" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">0</text>
+<rect x="139.39999999999998" y="125.1" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="145.99999999999997" y="123.94999999999999" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">STATUS</text>
+<text x="145.99999999999997" y="135.5" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">X≠0</text>
+<text x="145.99999999999997" y="131.0" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">.</text>
+<rect x="155.79999999999998" y="125.1" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="162.39999999999998" y="123.94999999999999" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">EEX</text>
+<text x="162.39999999999998" y="135.5" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">x=Y</text>
+<text x="162.39999999999998" y="131.0" font-size="3" font-weight="700" fill="white" text-anchor="middle">CHS</text>
+<rect x="172.2" y="125.1" width="13.2" height="11.5" rx="1" fill="#3b454f" stroke="#10191f" stroke-width=".25"/>
+<text x="178.79999999999998" y="123.94999999999999" font-size="2.05" font-weight="700" fill="#ffc262" text-anchor="middle">OR</text>
+<text x="178.79999999999998" y="135.5" font-size="2.05" font-weight="700" fill="#8bd8fc" text-anchor="middle">x=0</text>
+<text x="178.79999999999998" y="131.0" font-size="3.9" font-weight="700" fill="white" text-anchor="middle">+</text>
+<text x="18" y="149" font-size="3.35" font-weight="700" fill="#006b61" text-anchor="start">Módulo de 78 × 25,9 × 6 mm</text>
+<text x="192" y="149" font-size="3.35" font-weight="700" fill="#006b61" text-anchor="end">Área ativa de 64,14 × 21,28 mm</text>
+<text x="18" y="155" font-size="3.02" font-weight="400" fill="#46616b" text-anchor="start">Teclas de 13,2 × 11,5 mm, com passo de 16,4 × 16,6 mm. ENTER usa um único contato.</text>
+<text x="18" y="160" font-size="3.02" font-weight="400" fill="#46616b" text-anchor="start">O centro da tela é estimado. Confira a abertura, o conector e os furos na peça antes de cortar.</text>
+<text x="18" y="173" font-size="4.7" font-weight="700" fill="#132b35" text-anchor="start">Conector do TFT</text>
+<text x="192" y="173" font-size="3.05" font-weight="700" fill="#006b61" text-anchor="end">Siga a serigrafia da placa</text>
+<rect x="18" y="178" width="174" height="8" rx="0" fill="#132b35" stroke="none" stroke-width=".25"/>
+<text x="21" y="183.23" font-size="3" font-weight="700" fill="white" text-anchor="start">TFT</text>
+<text x="39" y="183.23" font-size="3" font-weight="700" fill="white" text-anchor="start">Sinal</text>
+<text x="62" y="183.23" font-size="3" font-weight="700" fill="white" text-anchor="start">Pico</text>
+<text x="90" y="183.23" font-size="3" font-weight="700" fill="white" text-anchor="start">Pino físico</text>
+<text x="118" y="183.23" font-size="3" font-weight="700" fill="white" text-anchor="start">Função</text>
+<rect x="18" y="186" width="174" height="8" rx="0" fill="#eaf1f0" stroke="none" stroke-width=".25"/>
+<text x="21" y="191.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">1</text>
+<text x="39" y="191.23" font-size="3" font-weight="700" fill="#132b35" text-anchor="start">GND</text>
+<text x="62" y="191.23" font-size="3" font-weight="700" fill="#132b35" text-anchor="start">GND</text>
+<text x="90" y="191.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">23</text>
+<text x="118" y="191.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">Terra comum</text>
+<rect x="18" y="194" width="174" height="8" rx="0" fill="#f7f9f9" stroke="none" stroke-width=".25"/>
+<text x="21" y="199.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">2</text>
+<text x="39" y="199.23" font-size="3" font-weight="700" fill="#132b35" text-anchor="start">VDD</text>
+<text x="62" y="199.23" font-size="3" font-weight="700" fill="#132b35" text-anchor="start">3V3 OUT</text>
+<text x="90" y="199.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">36</text>
+<text x="118" y="199.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">Alimentação de 3,3 V</text>
+<rect x="18" y="202" width="174" height="8" rx="0" fill="#eaf1f0" stroke="none" stroke-width=".25"/>
+<text x="21" y="207.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">3</text>
+<text x="39" y="207.23" font-size="3" font-weight="700" fill="#132b35" text-anchor="start">SCL</text>
+<text x="62" y="207.23" font-size="3" font-weight="700" fill="#132b35" text-anchor="start">GP18</text>
+<text x="90" y="207.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">24</text>
+<text x="118" y="207.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">SPI0 SCK   /   relógio</text>
+<rect x="18" y="210" width="174" height="8" rx="0" fill="#f7f9f9" stroke="none" stroke-width=".25"/>
+<text x="21" y="215.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">4</text>
+<text x="39" y="215.23" font-size="3" font-weight="700" fill="#132b35" text-anchor="start">SDA</text>
+<text x="62" y="215.23" font-size="3" font-weight="700" fill="#132b35" text-anchor="start">GP19</text>
+<text x="90" y="215.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">25</text>
+<text x="118" y="215.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">SPI0 MOSI   /   dados</text>
+<rect x="18" y="218" width="174" height="8" rx="0" fill="#eaf1f0" stroke="none" stroke-width=".25"/>
+<text x="21" y="223.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">5</text>
+<text x="39" y="223.23" font-size="3" font-weight="700" fill="#132b35" text-anchor="start">RES</text>
+<text x="62" y="223.23" font-size="3" font-weight="700" fill="#132b35" text-anchor="start">GP21</text>
+<text x="90" y="223.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">27</text>
+<text x="118" y="223.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">Reset ativo em nível baixo</text>
+<rect x="18" y="226" width="174" height="8" rx="0" fill="#f7f9f9" stroke="none" stroke-width=".25"/>
+<text x="21" y="231.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">6</text>
+<text x="39" y="231.23" font-size="3" font-weight="700" fill="#132b35" text-anchor="start">DC</text>
+<text x="62" y="231.23" font-size="3" font-weight="700" fill="#132b35" text-anchor="start">GP20</text>
+<text x="90" y="231.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">26</text>
+<text x="118" y="231.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">Seleção de comando ou dados</text>
+<rect x="18" y="234" width="174" height="8" rx="0" fill="#eaf1f0" stroke="none" stroke-width=".25"/>
+<text x="21" y="239.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">7</text>
+<text x="39" y="239.23" font-size="3" font-weight="700" fill="#132b35" text-anchor="start">CS</text>
+<text x="62" y="239.23" font-size="3" font-weight="700" fill="#132b35" text-anchor="start">GP17</text>
+<text x="90" y="239.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">22</text>
+<text x="118" y="239.23" font-size="3" font-weight="400" fill="#132b35" text-anchor="start">Seleção do TFT em nível baixo</text>
+<rect x="18" y="242" width="174" height="8" rx="0" fill="#f7f9f9" stroke="none" stroke-width=".25"/>
+<text x="21" y="247.23" font-size="3" font-weight="400" fill="#aa4b08" text-anchor="start">8</text>
+<text x="39" y="247.23" font-size="3" font-weight="700" fill="#aa4b08" text-anchor="start">BL</text>
+<text x="62" y="247.23" font-size="3" font-weight="700" fill="#aa4b08" text-anchor="start">GP22*</text>
+<text x="90" y="247.23" font-size="3" font-weight="400" fill="#aa4b08" text-anchor="start">29*</text>
+<text x="118" y="247.23" font-size="3" font-weight="400" fill="#aa4b08" text-anchor="start">Controle opcional da luz de fundo</text>
+<text x="18" y="257" font-size="3.25" font-weight="700" fill="#aa4b08" text-anchor="start">* BL depende do circuito do módulo</text>
+<text x="18" y="262.6" font-size="3" font-weight="400" fill="#46616b" text-anchor="start">Só ligue GP22 via 1 kΩ se BL for uma entrada lógica ativa em 3,3 V. Para LED direto, use um</text>
+<text x="18" y="267.2" font-size="3" font-weight="400" fill="#46616b" text-anchor="start">driver com limitação de corrente. A corrente da iluminação não deve passar pelo GPIO.</text>
+<path d="M18 279L68 279" stroke="#132b35" stroke-width="0.5"/>
+<path d="M18 277.4L18 280.6" stroke="#132b35" stroke-width="0.24"/>
+<path d="M28 277.4L28 280.6" stroke="#132b35" stroke-width="0.24"/>
+<path d="M38 277.4L38 280.6" stroke="#132b35" stroke-width="0.24"/>
+<path d="M48 277.4L48 280.6" stroke="#132b35" stroke-width="0.24"/>
+<path d="M58 277.4L58 280.6" stroke="#132b35" stroke-width="0.24"/>
+<path d="M68 277.4L68 280.6" stroke="#132b35" stroke-width="0.24"/>
+<text x="18" y="286" font-size="2.7" font-weight="400" fill="#46616b" text-anchor="start">Verificação de escala    /    50 mm</text>
+<text x="192" y="285.8" font-size="2.78" font-weight="700" fill="#006b61" text-anchor="end">16C     /     ESTUDO DE MONTAGEM     •     01</text>
+</svg>

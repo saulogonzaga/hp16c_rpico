@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>16C • Calculadora de programador</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#263536;background:radial-gradient(ellipse at 42% 25%,#f9f8f4,#e4e4de);min-height:100svh;display:grid;place-items:center;font:15px system-ui,sans-serif}
+body:before,.instrument:after{content:"";position:absolute;inset:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 170 170' width='170' height='170' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23000' filter='url(%23n)' opacity='.38' d='M0 0h170v170H0z'/%3E%3C/svg%3E");opacity:.32}
+main{width:min(94vw,980px,133svh);padding:24px 0;position:relative;container-type:inline-size}
+header,nav,.brand,.tool,footer{display:flex;align-items:center}
+header{justify-content:space-between;margin:0 .4cqw 3cqw}
+.brand{gap:10px;font-weight:650;letter-spacing:-.4px;font-size:17px}
+.brand b{background:#263536;color:#f9f8f4;padding:5px 8px;border-radius:6px;font:700 17px monospace}
+nav{gap:8px}
+button{cursor:pointer;color:inherit;font:inherit;user-select:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.tool{background:transparent;gap:7px;border:1px solid #23373038;border-radius:9px;padding:8px 12px;font-size:14px;font-weight:550}
+.tool:hover{background:#fff9;border-color:#798584}
+.tool svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+.instrument{border-radius:2.4cqw;background:linear-gradient(110deg,#444442,#27282a 68%,#202023);position:relative;padding:1.1cqw 2.5cqw 1.3cqw;box-shadow:inset 0 .18cqw .18cqw #ffffff70,inset .2cqw 0 .18cqw #ffffff29,inset -.2cqw -.26cqw .34cqw #101010,0 .85cqw 0 -.1cqw #161719,0 1.4cqw 1.3cqw -.33cqw #1818178a,0 3.7cqw 5cqw -1cqw #19191755}
+.instrument:after{opacity:.13;border-radius:inherit}
+.panel{height:17.8cqw;display:flex;align-items:center;justify-content:space-between;padding:0 6.1cqw 0 11cqw;background:repeating-linear-gradient(0deg,#fff1 0px,#0001 1px,transparent 2px),linear-gradient(113deg,#c3c2bb,#f0f0ec 18%,#c9cac7 50%,#dfdeda 75%,#b1b1ae);box-shadow:0 .23cqw .36cqw #090909, inset 0 .14cqw .13cqw white;border-radius:.38cqw}
+.bezel{padding:.7cqw 1.65cqw 1cqw;background:linear-gradient(#84847f,#c0c1bc 75%,#f7f6f2);border-radius:1.25cqw;box-shadow:0 .13cqw .2cqw white,inset 0 .2cqw .23cqw #0006}
+.lcd{width:56cqw;height:10.7cqw;border-radius:.65cqw;background:linear-gradient(112deg,#aeb599,#c1c8aa 77%,#b2b99e);color:#253126;box-shadow:inset 0 .44cqw .74cqw #111a13aa,inset .2cqw 0 .3cqw #19191277,inset 0 -.13cqw .16cqw #ffffff90;position:relative;padding:1.24cqw 1.8cqw .64cqw;text-shadow:.09cqw .17cqw .11cqw #36402942;font: bold 1.53cqw monospace}
+#number{height:6.45cqw;display:flex;justify-content:flex-end;align-items:center;white-space:nowrap;font-size:3cqw}
+#number svg{height:6cqw;max-width:100%;filter:drop-shadow(.1cqw .19cqw .08cqw #37403255)}
+#status{display:flex;justify-content:space-between;letter-spacing:.07em}
+#tag{opacity:.88}
+.badge{color:#f1f0e9;background:linear-gradient(130deg,#373733,#18191a);padding:.58cqw .86cqw;box-shadow:0 .24cqw .22cqw #fff9,0 -.12cqw .2cqw #161616,inset 0 0 0 .15cqw #212121,inset 0 0 0 .24cqw #ffffff85;font:bold 3.1cqw Arial;letter-spacing:-.14cqw;text-align:center;border-radius:.45cqw}
+.badge small{display:block;font:700 1.4cqw monospace;letter-spacing:.28em;border-bottom:.14cqw solid #eee;padding:.26cqw 0 .42cqw;margin-bottom:.34cqw}
+#board{outline:none;display:grid;grid-template-columns:repeat(10,1fr);grid-template-rows:repeat(4,9.86cqw);column-gap:1.87cqw;padding:.5cqw 2.05cqw 1.4cqw;margin-top:1.4cqw;background:linear-gradient(115deg,#272628,#18191a 64%,#151518);border:.28cqw solid #858480;box-shadow:0 0 0 .18cqw #111,inset 0 .18cqw .28cqw #080808;border-radius:.5cqw}
+.key{position:relative;background:none;border:0;padding:2.54cqw 0 .58cqw;outline-offset:2px;min-width:0;font-family:Arial,sans-serif}
+.key:before{content:"";position:absolute;inset:2.52cqw -.18cqw .18cqw;border-radius:.86cqw;background:#08090a;box-shadow:0 .16cqw .1cqw #ffffff29}
+.gold{position:absolute;top:.25cqw;left:50%;transform:translateX(-50%);color:#ffb446;font:600 1.37cqw/2.17cqw Arial;white-space:nowrap}
+.cap{position:relative;display:flex;height:100%;flex-direction:column;justify-content:space-between;text-align:center;border-radius:.68cqw;background:linear-gradient(180deg,#4b4a4a,#333234 9%,#242325 57%,#313033 65%,#29282a 68%,#201f21 98%);box-shadow:inset 0 .18cqw .14cqw #ffffff45,inset .18cqw 0 .24cqw #ffffff1c,inset -.19cqw 0 .14cqw #0007,0 .4cqw .18cqw #050506,0 .45cqw .1cqw .1cqw #111;transition:transform .06s}
+.cap strong{color:#f4f2eb;font-size:2.18cqw;font-weight:600;letter-spacing:-.055cqw;line-height:4.44cqw;text-shadow:0 .13cqw .14cqw black}
+.cap small{color:#68c8ed;font:600 1.43cqw/2.25cqw Arial}
+.key.long .cap strong{font-size:1.94cqw}
+.key.math .cap strong{font-size:3.1cqw;line-height:4.1cqw}
+.key.enter strong{font:600 2.09cqw/2.5cqw Arial;white-space:pre;padding-top:1cqw}
+.key.f .cap{background:linear-gradient(#ffbf4e,#e79825 65%,#c1781b 67%,#aa6618)}
+.key.g .cap{background:linear-gradient(#65c5e5,#289aca 65%,#197fa3 67%,#156887)}
+.key.f strong,.key.g strong{color:#121919;text-shadow:0 .11cqw .1cqw #ffffff50;font-size:2.55cqw}
+.key:hover .cap,.key.active .cap{filter:brightness(1.22)}
+.key:active .cap,.key.active .cap{transform:translateY(.36cqw);box-shadow:inset 0 .18cqw .14cqw #ffffff35}
+.key:focus-visible{outline:.18cqw solid #73ccee;border-radius:.3cqw}
+[data-shift="f"] .gold{color:#ffcd69;text-shadow:0 0 .85cqw #ff9900}
+[data-shift="g"] small{color:#9ae1ff;text-shadow:0 0 .8cqw #0088ff}
+.signature{text-align:center;font:600 1.22cqw/2.3cqw Arial;letter-spacing:.58cqw;color:#c8c7c1;padding-top:.56cqw}
+footer{justify-content:center;gap:9px;color:#53615e;font-size:14px;margin-top:4.8cqw;text-align:center;flex-wrap:wrap}
+kbd{display:inline-block;color:#303b3a;background:#fbfaf7;border:1px solid #c6c6bf;border-radius:5px;box-shadow:0 1px #b9b9b4;padding:3px 6px;font:600 13px monospace}
+dialog{background:#f8f7f3;max-width:min(92vw,510px);max-height:85svh;padding:25px;border:1px solid #ccc;border-radius:18px;color:#263536;box-shadow:0 16px 75px #0003;line-height:1.56}
+dialog::backdrop{background:#17202066;backdrop-filter:blur(3px)}
+dialog h2{margin:0 0 12px;display:flex;align-items:center;justify-content:space-between;font-size:22px}
+dialog p{margin:10px 0}
+dialog .tool{display:inline-flex}
+#stack{min-width:min(84vw,435px)}
+#values{font:bold 18px/1.75 monospace;overflow-wrap:anywhere}
+#values div{border-top:1px solid #0002;padding:8px 0}
+@media(max-width:760px){main{width:96vw}header{margin-bottom:5cqw}.brand{font-size:14px;gap:5px}.tool{padding:7px}footer{font-size:12px;gap:6px;margin-top:7cqw}nav{gap:4px}}
+@media(max-width:580px) and (orientation:portrait){
+  main{width:min(96vw,54svh);padding:10px 0}
+  .tool span{display:none}.brand{font-size:13px}
+  footer{gap:4px;font-size:11px}footer kbd{font-size:11px;padding:3px 4px}
+  .panel{height:22cqw;padding:0 3cqw}
+  .lcd{width:70cqw;height:15cqw;padding:1.6cqw 2cqw;font-size:2.3cqw}
+  #number{height:9cqw;font-size:4cqw}#number svg{height:8.4cqw}
+  #board{grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(8,16.6cqw);column-gap:2.15cqw;padding:1cqw 2cqw 2.1cqw}
+  .key{padding:4.55cqw 0 1cqw;grid-area:var(--mobile)!important}
+  .key:before{inset:4.3cqw -.32cqw .5cqw;border-radius:1.5cqw}
+  .gold{font-size:2.66cqw;line-height:4cqw}
+  .cap{border-radius:1.3cqw}.cap small{font-size:2.7cqw;line-height:4cqw}
+  .cap strong{font-size:4.3cqw;line-height:7.55cqw}
+  .key.long .cap strong{font-size:3.9cqw}.key.enter strong{font-size:3.9cqw;line-height:4.47cqw}
+  .key.math .cap strong,.key.g strong,.key.f strong{font-size:5.2cqw;line-height:7.4cqw}
+  .signature{font-size:2.1cqw;line-height:4.5cqw;letter-spacing:1cqw}
+}
+@media(max-height:520px) and (orientation:landscape){main{padding:8px 0;width:min(94vw,147svh)}header,footer{display:none}}
+</style>
+<main>
+<header>
+<div class="brand"><b>16C</b> Calculadora de programador</div>
+<nav>
+<button class="tool" id="showStack" title="Pilha" aria-label="Ver pilha"><svg viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><span>Pilha</span></button>
+<button class="tool" id="help" title="Guia" aria-label="Abrir guia"><svg viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v15q6-2 10 1 4-3 10-1V5q-6-2-10 1v15"/></svg><span>Guia</span></button>
+<button class="tool" id="reset" title="Reiniciar" aria-label="Reiniciar"><svg viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 1 7M4 4v6h6"/></svg></button>
+</nav>
+</header>
+<section class="instrument" aria-label="Calculadora RPN">
+<div class="panel"><div class="bezel"><div class="lcd" role="status"><div id="number">Carregando…</div><div id="status"><span id="tag"></span><span id="flags"></span><span id="prefix"></span></div></div></div><div class="badge"><small>RPN</small>16C</div></div>
+<div id="board" tabindex="-1"></div>
+<div class="signature">COMPUTER SCIENTIST</div>
+</section>
+<footer>Experimente <kbd>F</kbd><kbd>F</kbd><kbd>ENTER</kbd><kbd>1</kbd><kbd>+</kbd><kbd>DEC</kbd> <span>para obter <strong>256</strong></span></footer>
+</main>
+<dialog id="guide">
+<h2>Guia rápido<button class="tool" aria-label="Fechar" onclick="this.closest('dialog').close()">✕</button></h2>
+<p><b>Pilha RPN</b> · Digite <kbd>7</kbd> <kbd>ENTER</kbd> <kbd>2</kbd> <kbd>−</kbd> para calcular 7 − 2. O resultado fica em X. A tecla <b>x⇄y</b> troca os dois últimos valores.</p>
+<p><b>Funções</b> · Toque em <kbd>f</kbd> para usar a legenda laranja ou em <kbd>g</kbd> para a azul. Em seguida, toque na tecla correspondente. No computador, use <kbd>Shift</kbd> para f e <kbd>Ctrl</kbd> para g. As letras A–F digitam hexadecimais. Backspace apaga um dígito e Esc limpa X.</p>
+<p><b>Bases e sinais</b> · Comece em HEX com 16 bits. Use <kbd>8</kbd> <kbd>f</kbd> <kbd>STO</kbd> para selecionar 8 bits. Agora <kbd>F</kbd> <kbd>F</kbd> <kbd>DEC</kbd> mostra −1. Pressione <kbd>f</kbd> <kbd>3</kbd> para ver 255 sem sinal.</p>
+<p><b>Bits</b> · Para aplicar AND, digite dois valores separados por ENTER e pressione <kbd>f</kbd> <kbd>×</kbd>. Use <kbd>f</kbd> <kbd>ENTER</kbd> e um número de janela de 0 a 7 para ver grupos de oito dígitos. C indica transporte ou empréstimo e V indica estouro.</p>
+<p><b>Memória</b> · STO e RCL recebem um dígito de 0 a F. Para gravar um programa, pressione <kbd>g</kbd> <kbd>R/S</kbd>, insira as operações e repita o atalho. R/S executa. Reiniciar ou fechar a página apaga a memória.</p>
+</dialog>
+<dialog id="stack"><h2>Pilha RPN<button class="tool" aria-label="Fechar" onclick="this.closest('dialog').close()">✕</button></h2><div id="values"></div></dialog>
+<dialog id="confirm"><h2>Reiniciar a calculadora?</h2><p>A pilha, os registradores e o programa serão apagados.</p><button class="tool" onclick="this.closest('dialog').close()">Cancelar</button> <button class="tool" id="clear">Reiniciar</button></dialog>
+<!-- {{LICENSE}} -->
+<script type="module">
+{{RUNTIME}}
+</script>
+<script type="module">
+const $=id=>document.getElementById(id);
+const keys={{KEYMAP}};
+const labels={RDN:'R↓',RUP:'R↑',SWAP:'x⇄y','/':'÷','*':'×','-':'−',ENTER:'E\nN\nT\nE\nR',XRI:'x⇄(i)',I:'x⇄I',IND:'(i)',INDEX:'I',SHOWH:'SHOW',SHOWD:'SHOW',SHOWO:'SHOW',SHOWB:'SHOW',CLPRG:'CLR PRG',CLREG:'CLR REG','1C':"1’S",'2C':"2’S",UNS:'UNSGN',PRGM:'P/R',LEFT:'◂',RIGHT:'▸',LASTX:'LST x',SQRT:'√x',INV:'1/x','DBL*':'DBL×','DBL/':'DBL÷','X<=Y':'x≤y','X!=Y':'x≠y','X!=0':'x≠0','X>Y':'x>y','X=Y':'x=y','X=0':'x=0','X<0':'x<0','X>0':'x>0'};
+const buttons={};
+function label(k){return labels[k]||k}
+for(const [i,[key,f,g]] of keys.entries()){
+  if(key==='_')continue;
+  const b=document.createElement('button');
+  b.className='key '+(key==='ENTER'?'enter':key.length>2?'long':'+-*/'.includes(key)?'math':key);
+  b.style.gridArea=(1+Math.floor(i/10))+' / '+(1+i%10)+(key==='ENTER'?' / span 2':'');
+  b.style.setProperty('--mobile',(1+Math.floor(i/10)+(i%10>=5?4:0))+' / '+(1+i%5)+(key==='ENTER'?' / span 2':''));
+  b.dataset.key=key;
+  b.setAttribute('aria-label',key);
+  b.innerHTML='<span class="gold"></span><span class="cap"><strong></strong><small></small></span>';
+  b.querySelector('strong').textContent=label(key);
+  if(!['ON','f','g'].includes(key)){
+    b.querySelector('.gold').textContent=label(f);
+    b.querySelector('small').textContent=label(g);
+    b.title=key+'   •   f  '+label(f)+'   •   g  '+label(g);
+  }
+  b.onclick=()=>press(key);
+  $('board').append(b);buttons[key]=b;
+}
+const patterns={'0':'abcdef','1':'bc','2':'abdeg','3':'abcdg','4':'bcfg','5':'acdfg','6':'acdefg','7':'abc','8':'abcdefg','9':'abcdfg',A:'abcefg',B:'cdefg',C:'adef',D:'bcdeg',E:'adefg',F:'aefg','-':'g'};
+const h='M4 2L6 0H26L28 2L26 4H6Z',v='M2 4L4 6V23L2 25L0 23V6Z';
+const segments=[[h,0,0],[v,28,0],[v,28,25],[h,0,50],[v,0,25],[v,0,0],[h,0,25]];
+function number(str){
+  const el=$('number');el.setAttribute('aria-label',str);
+  if(!str||!/^[0-9A-F-]+$/.test(str)){el.textContent=str;return}
+  let svg='<svg viewBox="0 0 '+(str.length*43+5)+' 56" aria-hidden="true">';
+  for(let i=0;i<str.length;i++){
+    svg+='<g transform="translate('+(i*43+8)+',1) skewX(-6)">';
+    segments.forEach(([path,x,y],j)=>svg+='<path fill="currentColor" opacity="'+(patterns[str[i]].includes('abcdefg'[j])?1:.043)+'" d="'+path+'" transform="translate('+x+' '+y+')"/>');
+    svg+='</g>';
+  }
+  el.innerHTML=svg+'</svg>';
+}
+let api,timer;
+function press(key){
+  if(!api)return;
+  clearTimeout(timer);
+  if(buttons[key]){
+    const b=buttons[key];b.classList.add('active');setTimeout(()=>b.classList.remove('active'),100);
+  }
+  const [str,status,flags,prefix,shift,running,paused,stack]=JSON.parse(api(key));
+  number(str);$('tag').textContent=status;$('flags').textContent=flags;$('prefix').textContent=prefix;
+  $('board').dataset.shift=shift;
+  $('values').replaceChildren(...stack.map((v,i)=>{const d=document.createElement('div');d.textContent=['X','Y','Z','T','Last X'][i]+'   ·   '+v;return d}));
+  if(running)timer=setTimeout(()=>press('tick'),paused?700:20);
+}
+for(const dialog of document.querySelectorAll('dialog')){
+  dialog.addEventListener('close',()=>$('board').focus({preventScroll:true}));
+}
+$('help').onclick=()=>$('guide').showModal();
+$('showStack').onclick=()=>$('stack').showModal();
+$('reset').onclick=()=>$('confirm').showModal();
+$('clear').onclick=()=>{$('confirm').close();press('reset')};
+let modifier='';
+window.addEventListener('blur',()=>{modifier=''});
+window.addEventListener('keyup',e=>{
+  if(modifier===e.key)press(modifier==='Shift'?'f':'g');
+  modifier='';
+});
+window.addEventListener('keydown',e=>{
+  if(!e.repeat)modifier='';
+  if(document.querySelector('dialog[open]')||e.altKey||e.metaKey)return;
+  if(e.key==='Shift'||e.key==='Control'){
+    if(!e.repeat)modifier=e.key;
+    return;
+  }
+  if(e.ctrlKey)return;
+  if(document.activeElement.matches('nav button')){
+    if(e.key==='Enter'||e.key===' ')return;
+    $('board').focus({preventScroll:true});
+  }
+  const key=({Enter:'ENTER',Backspace:'BSP',',':'.',' ':'ENTER'})[e.key]||e.key.toUpperCase();
+  if(e.key==='Escape'){press('escape');return}
+  if(buttons[key]){e.preventDefault();if(!e.repeat||key==='BSP')press(key)}
+});
+try{
+const mp=await loadMicroPython({url:'data:application/wasm;base64,{{BINARY}}'});
+mp.runPython({{PYTHON}}+`
+import json
+c = Calc()
+def event(key):
+    global c
+    c.paused = False
+    if key == "reset":
+        c = Calc()
+    elif key == "escape":
+        c.pending = c.shift = ""
+        if not c.edit:
+            c.press("g")
+            c.press("BSP")
+    elif key == "tick":
+        for _ in range(12):
+            c.tick()
+            if not c.running or c.paused:
+                break
+    else:
+        c.press(key)
+    if not c.on:
+        return '["","","","","",false,false,[]]'
+    text = c.display()
+    prefix = c.pending or c.shift or ("RUN" if c.running else "PRGM" if c.edit else "")
+    if not c.edit and not c.msg and (len(text) > 12 or c.window):
+        end = len(text) - c.window
+        text = text[max(0,end-8):end]
+        prefix += (" <" if end > 8 else "") + (" >" if c.window else "")
+    flags = ("C " if c.flags[4] else "") + ("V" if c.flags[5] else "")
+    return json.dumps([text,c.status(),flags,prefix,c.shift,c.running,c.paused,[c.fmt(v) for v in c.s+[c.last]]])
+`);
+api=mp.globals.get('event');press('');
+}catch(error){number('Erro ao iniciar');console.error(error)}
+</script>
+</html>
